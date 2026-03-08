@@ -1,0 +1,24 @@
+{
+  "name": "ha-custom-card-boilerplate",
+  "private": true,
+  "version": "0.0.0",
+  "module": "my-custom-card.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently --names watch,serve -c gray,magenta \"npm run watch\" \"npm run serve\"",
+    "watch": "vite build --watch --mode development",
+    "serve": "vite preview",
+    "build": "tsc && vite build"
+  },
+  "dependencies": {
+    "lit": "^3.3.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.0-beta.13"
+  },
+  "overrides": {
+    "vite": "^8.0.0-beta.13"
+  }
+}
